@@ -7,26 +7,26 @@
 ## フォルダ構成
 リポジトリの主要な構造は以下の通りです:contentReference[oaicite:1]{index=1}。
 
-- [Notes/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Notes)  
+- [Notes/](https://github.com/iueda123/Write-Reviews-with-AI/tree/master/Notes)  
   調査やリファレンスをまとめたノート。  
-- [References/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/References)  
+- [References/](https://github.com/iueda123/Write-Reviews-with-AI/tree/master/References)  
   収集した参考資料。`md/` には軽量化したテキスト版、`pdf/` には原本が配置。  
-- [Analyses/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Analyses)  
+- [Analyses/](https://github.com/iueda123/Write-Reviews-with-AI/tree/master/Analyses)  
   解析関連のファイル。  
-- [Commons/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Commons)  
+- [Commons/](https://github.com/iueda123/Write-Reviews-with-AI/tree/master/Commons)  
   図表やデータなど、解析と原稿で共通利用するファイル。  
-- [Manuscripts/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Manuscripts)  
-  論文原稿。特に [`main.md`](https://github.com/iueda123/Write-Reviews-with-AI/blob/main/Manuscripts/main.md) が中心文書。  
-- [Managements/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Managements)  
+- [Manuscripts/](https://github.com/iueda123/Write-Reviews-with-AI/tree/master/Manuscripts)  
+  論文原稿。特に [`main.md`](https://github.com/iueda123/Write-Reviews-with-AI/blob/master/Manuscripts/main.md) が中心文書。  
+- [Managements/](https://github.com/iueda123/Write-Reviews-with-AI/tree/master/Managements)  
   プロジェクトの進行管理用。  
 
 ---
 
 ## クイックリンク
-- プロジェクト概要文書: [AGENTS.md](https://github.com/iueda123/Write-Reviews-with-AI/blob/main/AGENTS.md)  
-- 論文主原稿: [Manuscripts/main.md](https://github.com/iueda123/Write-Reviews-with-AI/blob/main/Manuscripts/main.md)  
-- 参考資料（md版）: [References/md/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/References/md)  
-- 解析ファイル: [Analyses/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Analyses)  
+- プロジェクト概要文書: [AGENTS.md](https://github.com/iueda123/Write-Reviews-with-AI/blob/master/AGENTS.md)  
+- 論文主原稿: [Manuscripts/main.md](https://github.com/iueda123/Write-Reviews-with-AI/blob/master/Manuscripts/main.md)  
+- 参考資料（md版）: [References/md/](https://github.com/iueda123/Write-Reviews-with-AI/tree/master/References/md)  
+- 解析ファイル: [Analyses/](https://github.com/iueda123/Write-Reviews-with-AI/tree/master/Analyses)  
 
 ---
 
