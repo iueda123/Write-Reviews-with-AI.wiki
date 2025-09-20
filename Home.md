@@ -1,1 +1,43 @@
-Welcome to the Write-Reviews-with-AI wiki!
+# Write-Reviews-with-AI Overview
+
+このプロジェクトは **学術論文（特にレビュー論文）の執筆方法に関する調査・研究** を進め、成果を学会発表や学術雑誌投稿に結実させることを目的としています:contentReference[oaicite:0]{index=0}。
+
+---
+
+## フォルダ構成
+リポジトリの主要な構造は以下の通りです:contentReference[oaicite:1]{index=1}。
+
+- [Notes/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Notes)  
+  調査やリファレンスをまとめたノート。  
+- [References/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/References)  
+  収集した参考資料。`md/` には軽量化したテキスト版、`pdf/` には原本が配置。  
+- [Analyses/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Analyses)  
+  解析関連のファイル。  
+- [Commons/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Commons)  
+  図表やデータなど、解析と原稿で共通利用するファイル。  
+- [Manuscripts/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Manuscripts)  
+  論文原稿。特に [`main.md`](https://github.com/iueda123/Write-Reviews-with-AI/blob/main/Manuscripts/main.md) が中心文書。  
+- [Managements/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Managements)  
+  プロジェクトの進行管理用。  
+
+---
+
+## クイックリンク
+- プロジェクト概要文書: [AGENTS.md](https://github.com/iueda123/Write-Reviews-with-AI/blob/main/AGENTS.md)  
+- 論文主原稿: [Manuscripts/main.md](https://github.com/iueda123/Write-Reviews-with-AI/blob/main/Manuscripts/main.md)  
+- 参考資料（md版）: [References/md/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/References/md)  
+- 解析ファイル: [Analyses/](https://github.com/iueda123/Write-Reviews-with-AI/tree/main/Analyses)  
+
+---
+
+## 推奨の使い方
+1. **References/** で関連論文や資料を確認。  
+2. **Notes/** にあるノートを通じて整理された観点を参照。  
+3. **Analyses/** でデータ解析結果を確認。  
+4. **Commons/** の図表データを活用しながら **Manuscripts/** で原稿執筆を進める。  
+
+---
+
+## 今後の発展
+- 研究成果を [[Evaluation]] に整理（進捗やメトリクス）。  
+- 書誌情報や関連論文は [[References]] ページに集約予定。  
