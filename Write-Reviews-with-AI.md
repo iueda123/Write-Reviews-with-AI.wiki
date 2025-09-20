@@ -1,3 +1,3 @@
 Welcome to the Write-Reviews-with-AI wiki!
 
-[./Notes/2025.09.21.md]
+[Note of 2025.09.21](./Notes/2025.09.21.md)
